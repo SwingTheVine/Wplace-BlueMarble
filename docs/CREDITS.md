@@ -35,6 +35,7 @@ Special Thanks:
 * [cfp](https://github.com/cfpwastaken) for creating the template overlay that Blue Marble was based on!
 * [ForceNetwork](https://forcenetwork.cloud/) for hosting the [telemetry server](https://github.com/SwingTheVine/Wplace-TelemetryServer)!
 * TheBlueCorner for getting me interested in online pixel canvases!
+* Som for believing in me.
 
 [Donators](https://ko-fi.com/swingthevine):
 * Soultree

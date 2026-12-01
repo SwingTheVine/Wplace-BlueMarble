@@ -1,3 +1,11 @@
+<h1>This project is currently unmaintained.</h1>
+<p>I (SwingTheVine) may release updates in the future, but I highly doubt it due to where my life is now, and where my life is going.</p>
+<p>If you wish to maintain this project, please feel free to make a fork and distribute your maintained copy. That is one of the reasons I made this project open-source.</p>
+<sub>Alea iacta est.</sub>
+<br>
+<br>
+<hr>
+<br>
 <table>
   <tr>
     <td><a href="#blue-marble">Blue Marble</a></td>
