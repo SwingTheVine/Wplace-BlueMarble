@@ -2,7 +2,7 @@
 // @name            Blue Marble
 // @name:en         Blue Marble
 // @namespace       https://github.com/SwingTheVine/
-// @version         0.95.78
+// @version         0.96.0
 // @description     A userscript to enhance the user experience on Wplace.live. This includes, but is not limited to: uploading images to display locally on a canvas, adding a button to move the Wplace color palette menu, and other QoL features.
 // @description:en  A userscript to enhance the user experience on Wplace.live. This includes, but is not limited to: uploading images to display locally on a canvas, adding a button to move the Wplace color palette menu, and other QoL features.
 // @author          SwingTheVine
@@ -3112,7 +3112,7 @@ Should Agg Skip: %c${shouldAggSkipTransTiles}%c`, consoleCSS.BLUE, consoleCSS.RE
       transCanvas,
       transContext
     }) {
-      console.debug(`${this.scriptName}%c: Calculating template tile transparency...`, consoleCSS.BLUE, consoleCSS.RESET);
+      console.debug(`%c${this.scriptName}%c: Calculating template tile transparency...`, consoleCSS.BLUE, consoleCSS.RESET);
       console.debug(`%c${this.scriptName}%c: User Settings:
 Should Skip: %c${this.shouldSkipTransTiles}%c;
 Should Agg Skip: %c${this.shouldAggSkipTransTiles}%c`, consoleCSS.BLUE, consoleCSS.RESET, consoleCSS.CYAN, consoleCSS.RESET, consoleCSS.CYAN, consoleCSS.RESET);
@@ -3889,10 +3889,10 @@ Should Agg Skip: %c${shouldAggSkipTransTiles}%c`, consoleCSS.BLUE, consoleCSS.RE
       this.templatesArray = [];
       this.templatesArray.push(template);
       this.windowMain.handleDisplayStatus(`Template created at ${coords.join(", ")}!`);
-      console.info(`%c${this.scriptName}%c: There are now %c${Object.keys(this.templatesJSON.templates).length}%c templates loaded!`, consoleCSS.BLUE, consoleCSS.RESET, consoleCSS.CYAN, consoleCSS.RESET);
-      console.debug(`%c${this.scriptName}%c: Value of %ctemplatesJSON%c:`, consoleCSS.BLUE, consoleCSS.RESET, consoleCSS.MAGENTA, consoleCSS.RESET, this.templatesJSON);
-      console.debug(`%c${this.scriptName}%c: Value of %ctemplatesArray%c:`, consoleCSS.BLUE, consoleCSS.RESET, consoleCSS.MAGENTA, consoleCSS.RESET, this.templatesArray);
-      console.debug(`%c${this.scriptName}%c: Value of %ctemplatesJSON%c as a string:`, consoleCSS.BLUE, consoleCSS.RESET, consoleCSS.MAGENTA, consoleCSS.RESET, JSON.stringify(this.templatesJSON));
+      console.info(`%c${this.name}%c: There are now %c${Object.keys(this.templatesJSON.templates).length}%c templates loaded!`, consoleCSS.BLUE, consoleCSS.RESET, consoleCSS.CYAN, consoleCSS.RESET);
+      console.debug(`%c${this.name}%c: Value of %ctemplatesJSON%c:`, consoleCSS.BLUE, consoleCSS.RESET, consoleCSS.MAGENTA, consoleCSS.RESET, this.templatesJSON);
+      console.debug(`%c${this.name}%c: Value of %ctemplatesArray%c:`, consoleCSS.BLUE, consoleCSS.RESET, consoleCSS.MAGENTA, consoleCSS.RESET, this.templatesArray);
+      console.debug(`%c${this.name}%c: Value of %ctemplatesJSON%c as a string:`, consoleCSS.BLUE, consoleCSS.RESET, consoleCSS.MAGENTA, consoleCSS.RESET, JSON.stringify(this.templatesJSON));
       await __privateMethod(this, _TemplateManager_instances, storeTemplates_fn).call(this);
     }
     /** Deletes a template from the JSON object.
